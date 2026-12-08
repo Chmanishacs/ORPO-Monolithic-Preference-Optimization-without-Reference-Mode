@@ -2,8 +2,6 @@
 
 A small, fully reproducible implementation of *ORPO* (Odds Ratio Preference Optimization) and a proposed extension, written for a paper-implementation project.
 
-> *Paper:* J. Hong, N. Lee, J. Thorne, ORPO: Monolithic Preference Optimization without Reference Model, arXiv:2403.07691, 2024.
-
 ## Overview
 
 Aligning a language model with human preferences usually takes several stages: supervised fine-tuning (SFT), then a preference stage that needs a reward model or a frozen reference model. ORPO merges these into *one stage and one model*. It adds a single odds-ratio penalty to the standard SFT loss:
