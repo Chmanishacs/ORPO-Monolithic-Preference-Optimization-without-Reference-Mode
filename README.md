@@ -3,7 +3,6 @@
 A small, fully reproducible implementation of *ORPO* (Odds Ratio Preference Optimization) and a proposed extension, written for a paper-implementation project.
 
 > *Paper:* J. Hong, N. Lee, J. Thorne, ORPO: Monolithic Preference Optimization without Reference Model, arXiv:2403.07691, 2024.
-> *Official code:* https://github.com/xfactlab/orpo
 
 ## Overview
 
