@@ -1,4 +1,4 @@
-# **ORPO: Monolithic Preference Optimization without a Reference Model**
+# ORPO: Monolithic Preference Optimization without a Reference Model
 
 A small, fully reproducible implementation of *ORPO* (Odds Ratio Preference Optimization) and a proposed extension, written for a paper-implementation project.
 
@@ -38,17 +38,6 @@ Our improvement targets gaps 1 and 2. Gaps 3 and 4 are left for future work.
 - *λ warm-up:* λ is ramped linearly from 0 to its maximum over the first 30% of training, so early training is plain SFT and the model adapts to the domain before the penalty grows.
 - *Chosen-likelihood anchor:* a hinge term γ · max(0, floor − ℓ_w), where floor is the running peak of the chosen log-probability (EMA 0.95) minus τ. If the chosen likelihood drops more than τ below its best value, the term pushes it back up. We use γ = 1.0 and τ = 0.1.
 - Without the warm-up and the anchor (constant λ, γ = 0), the method is original ORPO. In the notebook, use method="orpo" for that, so the comparison is fair.
-
-## Repository contents
-
-| File | Description |
-|---|---|
-| orpo_implementation.ipynb | Main notebook: ORPO, the improvement, and the comparison. *Start here.* |
-| orpo_toy.py | The same experiment as a script, with extra baselines (DPO, λ sweep) and figures. |
-| orpo_opt125m.py | PyTorch version for OPT-125M on HH-RLHF. *Untested*: written but not run. |
-| ORPO_results.pdf | Results summary from orpo_toy.py. |
-| ORPO_notebook_output.pdf | Printed output of the notebook. |
-| results.json | Raw numbers behind the results. |
 
 ## Quick start
 
